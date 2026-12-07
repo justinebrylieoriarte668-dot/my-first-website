@@ -1,100 +1,134 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+    <title>Justine | Personal Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f7fb;
-            color: #222;
-        }
-
-        header {
-            background: #123b70;
-            color: white;
-            padding: 20px 50px;
-            text-align: center;
-        }
-
-        nav {
-            background: #0b2850;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 100px 20px;
-        }
-
-        .hero h1 {
-            font-size: 40px;
-            color: #123b70;
-            margin-bottom: 15px;
-        }
-
-        .hero p {
-            font-size: 18px;
-            margin-bottom: 25px;
-        }
-
-        button {
-            background: #1769aa;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-
-        footer {
-            background: #123b70;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
 </head>
-
 <body>
 
     <header>
-        <h2>My First Website</h2>
+        <nav class="navbar">
+            <h2 class="logo">Justine<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="intro">HELLO, I'M</p>
 
-    <section class="hero" id="home">
-        <h1>Welcome to My Website!</h1>
-        <p>This is my first website deployed using GitHub and Vercel.</p>
-        <button onclick="alert('Welcome to my website!')">
-            Get Started
-        </button>
+            <h1>Justine Brylie<br><span>Oriarte</span></h1>
+
+            <h3>IT Student | Aspiring Web Developer</h3>
+
+            <p>
+                Welcome to my personal portfolio!
+                I am passionate about technology,
+                web development, and learning new skills.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+
+        <div class="profile">
+            <div class="profile-circle">JO</div>
+            <h2>IT STUDENT</h2>
+            <p>Creative • Dedicated • Hardworking</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p class="section-text">
+            Hi! My name is Justine Brylie Oriarte.
+            I am an Information Technology student
+            from section ITNSA5M1.
+
+            I enjoy learning about computers,
+            networking, programming, and website
+            development. My goal is to improve my
+            technical skills and become a successful
+            IT professional in the future.
+        </p>
+    </section>
+
+    <section id="skills" class="section light">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Creating website structures and web pages.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Designing and styling modern websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Adding interactive features to websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>Learning network configuration and troubleshooting.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>A personal website introducing my background and skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>VLAN Configuration</h3>
+                <p>A networking activity using switches and computers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Server Setup</h3>
+                <p>A school activity involving Apache and Nginx web servers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section light">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="section-text">
+            Thank you for visiting my portfolio!
+            Feel free to contact me through my email.
+        </p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Me an Email
+        </a>
     </section>
 
     <footer>
-        <p>© 2026 My First Website. All Rights Reserved.</p>
+        <p>© 2026 Justine Brylie Oriarte | Personal Portfolio</p>
     </footer>
 
+    <script src="./script.js"></script>
 </body>
 </html>
+
