@@ -1,7 +1,13 @@
 
+// Smooth scrolling for navigation links
+
 document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+
     link.addEventListener("click", function(event) {
-        const target = document.querySelector(this.getAttribute("href"));
+
+        const target = document.querySelector(
+            this.getAttribute("href")
+        );
 
         if (target) {
             event.preventDefault();
@@ -10,7 +16,9 @@ document.querySelectorAll('a[href^="#"]').forEach(function(link) {
                 behavior: "smooth"
             });
         }
+
     });
+
 });
 
-console.log("Portfolio website is ready!");
+console.log("Our Team Portfolio is ready!");
